@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/cod2.ru.ico",
     "slug": "co-d2-ru",
     "status": "up",
-    "uptime": "57.59%",
+    "uptime": "57.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "34.83%",
-    "time": 2642,
-    "timeDay": 2508,
-    "timeWeek": 2627,
-    "timeMonth": 2932,
-    "timeYear": 2642,
+    "uptimeYear": "35.13%",
+    "time": 2647,
+    "timeDay": 3746,
+    "timeWeek": 2759,
+    "timeMonth": 2985,
+    "timeYear": 2647,
     "dailyMinutesDown": {
       "2026-08-15": 1402,
       "2026-08-14": 1440,
@@ -251,8 +251,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   }
 ]
